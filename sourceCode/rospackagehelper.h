@@ -6,7 +6,7 @@
 #include <map>
 
 /*!
- * \brief A helper class that resolves the root directory for a "package://"-schemed URLs in URDF mesh definitions.
+ * \brief A helper class that resolves the root directory for "package://"-schemed URLs in URDF mesh definitions.
  *
  * Internally, it uses the Bash "rospack find" command, so in order for this to work, you need to run CoppeliaSim from
  * a ROS-enabled command line.
@@ -35,7 +35,7 @@ private:
      * by supplying an adverse package name. Always be sure what you're doing.
      * \param command The command to execute.
      * \return Stdout of the command.
-     * \throw std::runtime_exception If the execution failed (the command returned a non-zero exit code).
+     * \throw std::runtime_error If the execution failed (the command returned a non-zero exit code).
      */
     static std::string exec(const char* command);
 };
