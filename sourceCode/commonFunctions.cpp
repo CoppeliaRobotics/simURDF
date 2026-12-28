@@ -91,7 +91,7 @@ void setSimObjectName(int objectHandle,const char* desiredName)
 #else
     std::string baseName(desiredName);
     for (int i=0;i<int(baseName.size());i++)
-    { // Objects in CoppeliaSim can only contain a-z, A-Z, 0-9, '_' or exaclty one '#' optionally followed by a number
+    { // Objects in CoppeliaSim can only contain a-z, A-Z, 0-9, '_' or exactly one '#' optionally followed by a number
         char n=baseName[i];
         if ( ((n<'a')||(n>'z')) && ((n<'A')||(n>'Z')) && ((n<'0')||(n>'9')) )
             baseName[i]='_';

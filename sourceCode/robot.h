@@ -32,7 +32,7 @@ public:
     ~robot();
 
     void openString(std::string urdf); //opens a URDF from string
-    void openFile(std::string filenameAndPath); //opens the filenamAndPath which is given by a file dialog and sets packagePath
+    void openFile(std::string filenameAndPath); //opens the filenameAndPath which is given by a file dialog and sets packagePath
 
     void initRobotFromDoc(int options,const char* packageReplaceStr,const char* urdfFile);
     

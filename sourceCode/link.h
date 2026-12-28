@@ -16,7 +16,7 @@
 #include "commonFunctions.h"
 
 /**
- * An element is a <visual>, <intertial> or <collision> element
+ * An element is a <visual>, <inertial> or <collision> element
  */
 class urdfVisualOrCollision
 {
@@ -63,7 +63,7 @@ public:
 
     std::string name;
 
-    //This variables does not came from the urdf.
+    //These variables do not come from the urdf.
     std::string parent;
     int nParent;
 
